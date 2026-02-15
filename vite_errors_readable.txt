@@ -1,0 +1,10 @@
+﻿
+> kodnest-premium-build-system@0.1.0 build
+> tsc && vite build
+
+src/App.tsx(2,41): error TS2307: Cannot find module 'react-router-dom' or its corresponding type declarations.
+src/components/Layout.tsx(2,30): error TS2307: Cannot find module 'react-router-dom' or its corresponding type declarations.
+src/components/Layout.tsx(11,8): error TS2307: Cannot find module 'lucide-react' or its corresponding type declarations.
+src/main.tsx(3,31): error TS2307: Cannot find module 'react-router-dom' or its corresponding type declarations.
+src/pages/LandingPage.tsx(2,22): error TS2307: Cannot find module 'react-router-dom' or its corresponding type declarations.
+src/pages/LandingPage.tsx(3,53): error TS2307: Cannot find module 'lucide-react' or its corresponding type declarations.
